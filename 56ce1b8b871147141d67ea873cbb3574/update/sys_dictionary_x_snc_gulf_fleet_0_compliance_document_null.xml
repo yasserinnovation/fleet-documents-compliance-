@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="INSERT_OR_UPDATE" element="" table="x_snc_gulf_fleet_0_compliance_document">
+    <sys_id>e76a14890b4f489ab38be31edb280a8e</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>sys_dictionary_x_snc_gulf_fleet_0_compliance_document_null</sys_update_name>
+    <active>true</active>
+    <attributes/>
+    <audit>true</audit>
+    <element/>
+    <internal_type>collection</internal_type>
+    <name>x_snc_gulf_fleet_0_compliance_document</name>
+    <read_only>false</read_only>
+    <text_index>false</text_index>
+  </sys_dictionary>
+</record_update>

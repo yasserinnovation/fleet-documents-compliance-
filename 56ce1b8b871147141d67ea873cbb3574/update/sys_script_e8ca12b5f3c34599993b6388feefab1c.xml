@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script">
+  <sys_script action="INSERT_OR_UPDATE">
+    <sys_id>e8ca12b5f3c34599993b6388feefab1c</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>sys_script_e8ca12b5f3c34599993b6388feefab1c</sys_update_name>
+    <abort_action>false</abort_action>
+    <access>package_private</access>
+    <action_delete>false</action_delete>
+    <action_insert>true</action_insert>
+    <action_query>false</action_query>
+    <action_update>false</action_update>
+    <active>true</active>
+    <add_message>false</add_message>
+    <advanced>true</advanced>
+    <change_fields>false</change_fields>
+    <client_callable>false</client_callable>
+    <collection>x_snc_gulf_fleet_0_compliance_document</collection>
+    <condition/>
+    <description>Increments version number on renewal</description>
+    <execute_function>false</execute_function>
+    <filter_condition>parent_documentISNOTEMPTY</filter_condition>
+    <is_rest>false</is_rest>
+    <message/>
+    <name>Version on Renewal</name>
+    <order>40</order>
+    <priority>100</priority>
+    <rest_method/>
+    <rest_method_text/>
+    <rest_service/>
+    <rest_service_text/>
+    <rest_variables/>
+    <role_conditions/>
+    <script><![CDATA[(function() {
+  var parentId = current.getValue('parent_document');
+  if (!parentId) return;
+  var parent = new GlideRecord('x_snc_gulf_fleet_0_compliance_document');
+  if (parent.get(parentId)) {
+    var parentVersion = parseInt(parent.getValue('version_number')) || 1;
+    current.setValue('version_number', parentVersion + 1);
+    current.setValue('country', parent.getValue('country'));
+    current.setValue('document_type', parent.getValue('document_type'));
+    current.setValue('holder_type', parent.getValue('holder_type'));
+    current.setValue('holder_vehicle', parent.getValue('holder_vehicle'));
+    current.setValue('holder_driver', parent.getValue('holder_driver'));
+    parent.setValue('status', 'renewed');
+    parent.update();
+  }
+})();
+]]></script>
+    <sys_policy/>
+    <template/>
+    <when>before</when>
+  </sys_script>
+</record_update>

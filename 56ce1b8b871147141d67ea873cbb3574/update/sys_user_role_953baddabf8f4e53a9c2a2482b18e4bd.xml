@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+  <sys_user_role action="INSERT_OR_UPDATE">
+    <sys_id>953baddabf8f4e53a9c2a2482b18e4bd</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>sys_user_role_953baddabf8f4e53a9c2a2482b18e4bd</sys_update_name>
+    <assignable_by/>
+    <can_delegate>true</can_delegate>
+    <description>Fleet Executive - Dashboard view and analytics</description>
+    <elevated_privilege>false</elevated_privilege>
+    <grantable>true</grantable>
+    <name>x_snc_gulf_fleet_0.exec</name>
+    <scoped_admin>false</scoped_admin>
+    <suffix>exec</suffix>
+  </sys_user_role>
+</record_update>

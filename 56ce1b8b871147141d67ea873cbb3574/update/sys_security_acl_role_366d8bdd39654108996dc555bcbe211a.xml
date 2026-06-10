@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>366d8bdd39654108996dc555bcbe211a</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>sys_security_acl_role_366d8bdd39654108996dc555bcbe211a</sys_update_name>
+    <sys_security_acl>6a0fcc3450cf4685adde8b4602e9ed6d</sys_security_acl>
+    <sys_user_role name="x_snc_gulf_fleet_0.mechanic">d53530b4e3164a688d068436d44c5c8e</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

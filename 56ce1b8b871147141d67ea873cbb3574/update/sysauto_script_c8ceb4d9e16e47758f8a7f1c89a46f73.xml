@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+  <sysauto_script action="INSERT_OR_UPDATE">
+    <sys_id>c8ceb4d9e16e47758f8a7f1c89a46f73</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>sysauto_script_c8ceb4d9e16e47758f8a7f1c89a46f73</sys_update_name>
+    <active>true</active>
+    <advanced>false</advanced>
+    <business_calendar/>
+    <condition/>
+    <conditional>false</conditional>
+    <entered_run_end/>
+    <entered_run_start/>
+    <entered_time>1970-01-01 07:00:00</entered_time>
+    <max_drift/>
+    <name>Reminder Notification Dispatcher</name>
+    <offset/>
+    <offset_type>0</offset_type>
+    <repeat_every/>
+    <run_as/>
+    <run_as_tz/>
+    <run_dayofmonth>1</run_dayofmonth>
+    <run_dayofweek>1</run_dayofweek>
+    <run_daysofweek/>
+    <run_end/>
+    <run_month>1</run_month>
+    <run_period/>
+    <run_start>2026-06-10 20:59:08</run_start>
+    <run_time>1970-01-01 07:00:00</run_time>
+    <run_type>daily</run_type>
+    <run_weekinmonth>1</run_weekinmonth>
+    <script><![CDATA[(function() {
+  var today = new GlideDateTime();
+  var todayStr = today.getDate().getValue();
+  var gr = new GlideRecord('x_snc_gulf_fleet_0_compliance_document');
+  gr.addQuery('reminder_date', todayStr);
+  gr.addQuery('status', 'valid');
+  gr.query();
+  while (gr.next()) {
+    var task = new GlideRecord('task');
+    task.initialize();
+    task.setValue('short_description', 'Renew ' + gr.getDisplayValue('document_type') + ' for ' + gr.getDisplayValue('holder_vehicle'));
+    task.setValue('description', 'Document expires on ' + gr.getValue('expiry_date'));
+    task.setValue('assigned_to', gr.getValue('registered_by'));
+    task.setValue('priority', '2');
+    var taskId = task.insert();
+    gr.setValue('renewal_task', taskId);
+    gr.setValue('status', 'renewal_due');
+    gr.update();
+  }
+  gs.info('Fleet Compliance: Reminder dispatcher completed');
+})();
+]]></script>
+    <sys_policy/>
+    <time_zone/>
+    <upgrade_safe>false</upgrade_safe>
+  </sysauto_script>
+</record_update>

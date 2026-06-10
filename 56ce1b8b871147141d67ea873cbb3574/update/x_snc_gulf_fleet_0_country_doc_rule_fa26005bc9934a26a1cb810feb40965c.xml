@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_snc_gulf_fleet_0_country_doc_rule">
+  <x_snc_gulf_fleet_0_country_doc_rule action="INSERT_OR_UPDATE">
+    <sys_id>fa26005bc9934a26a1cb810feb40965c</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>x_snc_gulf_fleet_0_country_doc_rule_fa26005bc9934a26a1cb810feb40965c</sys_update_name>
+    <applicable>true</applicable>
+    <country>kuwait</country>
+    <document_type>logo_permit</document_type>
+    <is_critical>false</is_critical>
+    <lead_time_months>2</lead_time_months>
+  </x_snc_gulf_fleet_0_country_doc_rule>
+</record_update>

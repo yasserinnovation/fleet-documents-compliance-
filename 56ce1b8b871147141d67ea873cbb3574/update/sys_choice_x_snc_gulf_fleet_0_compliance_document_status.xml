@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="status" table="x_snc_gulf_fleet_0_compliance_document">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>51e439e45ac44f87ae9b25011a4b5703</sys_id>
+      <name>x_snc_gulf_fleet_0_compliance_document</name>
+      <element>status</element>
+      <label>Valid</label>
+      <value>valid</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>db77a474e7bb42718841d20dbf23eb32</sys_id>
+      <name>x_snc_gulf_fleet_0_compliance_document</name>
+      <element>status</element>
+      <label>Renewal Due</label>
+      <value>renewal_due</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>4db3638d6ae645c8919cca82ba482d07</sys_id>
+      <name>x_snc_gulf_fleet_0_compliance_document</name>
+      <element>status</element>
+      <label>Renewing</label>
+      <value>renewing</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>1cefee4dedb7428cac541648c7db560c</sys_id>
+      <name>x_snc_gulf_fleet_0_compliance_document</name>
+      <element>status</element>
+      <label>Expired</label>
+      <value>expired</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>6132b87479c745549e23ee9796c7a85b</sys_id>
+      <name>x_snc_gulf_fleet_0_compliance_document</name>
+      <element>status</element>
+      <label>Renewed</label>
+      <value>renewed</value>
+      <sequence>4</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>8fe052c0c38a46b0951824627d01b31b</sys_id>
+      <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+      <name>x_snc_gulf_fleet_0_compliance_document</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

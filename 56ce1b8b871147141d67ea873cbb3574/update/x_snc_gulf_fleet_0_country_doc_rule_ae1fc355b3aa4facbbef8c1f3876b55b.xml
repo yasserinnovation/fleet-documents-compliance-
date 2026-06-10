@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_snc_gulf_fleet_0_country_doc_rule">
+  <x_snc_gulf_fleet_0_country_doc_rule action="INSERT_OR_UPDATE">
+    <sys_id>ae1fc355b3aa4facbbef8c1f3876b55b</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>x_snc_gulf_fleet_0_country_doc_rule_ae1fc355b3aa4facbbef8c1f3876b55b</sys_update_name>
+    <applicable>true</applicable>
+    <country>ksa</country>
+    <document_type>crash_barrier_certificate</document_type>
+    <is_critical>true</is_critical>
+    <lead_time_months>1</lead_time_months>
+  </x_snc_gulf_fleet_0_country_doc_rule>
+</record_update>

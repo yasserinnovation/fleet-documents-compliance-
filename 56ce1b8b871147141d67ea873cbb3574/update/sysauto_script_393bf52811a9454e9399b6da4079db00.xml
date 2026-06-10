@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+  <sysauto_script action="INSERT_OR_UPDATE">
+    <sys_id>393bf52811a9454e9399b6da4079db00</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>sysauto_script_393bf52811a9454e9399b6da4079db00</sys_update_name>
+    <active>true</active>
+    <advanced>false</advanced>
+    <business_calendar/>
+    <condition/>
+    <conditional>false</conditional>
+    <entered_run_end/>
+    <entered_run_start/>
+    <entered_time>1970-01-01 01:00:00</entered_time>
+    <max_drift/>
+    <name>Daily Compliance Status Recompute</name>
+    <offset/>
+    <offset_type>0</offset_type>
+    <repeat_every/>
+    <run_as/>
+    <run_as_tz/>
+    <run_dayofmonth>1</run_dayofmonth>
+    <run_dayofweek>1</run_dayofweek>
+    <run_daysofweek/>
+    <run_end/>
+    <run_month>1</run_month>
+    <run_period/>
+    <run_start>2026-06-10 20:59:08</run_start>
+    <run_time>1970-01-01 01:00:00</run_time>
+    <run_type>daily</run_type>
+    <run_weekinmonth>1</run_weekinmonth>
+    <script><![CDATA[(function() {
+  var gr = new GlideRecord('x_snc_gulf_fleet_0_compliance_document');
+  gr.addQuery('status', '!=', 'renewed');
+  gr.query();
+  while (gr.next()) {
+    var expiryDate = gr.getValue('expiry_date');
+    if (!expiryDate) continue;
+    var today = new GlideDateTime();
+    var expiry = new GlideDateTime(expiryDate + ' 00:00:00');
+    var duration = GlideDateTime.subtract(today, expiry);
+    var daysToExpiry = Math.floor(duration.getNumericValue() / (1000 * 60 * 60 * 24));
+    gr.setValue('days_to_expiry', daysToExpiry);
+    var renewalTask = gr.getValue('renewal_task');
+    if (renewalTask) {
+      var task = new GlideRecord('task');
+      if (task.get(renewalTask) && task.getValue('state') != '3' && task.getValue('state') != '7') {
+        gr.setValue('status', 'renewing');
+        gr.update();
+        continue;
+      }
+    }
+    if (daysToExpiry < 0) {
+      gr.setValue('status', 'expired');
+      if (gr.getValue('is_critical') == 'true' || gr.getValue('is_critical') == '1') {
+        gr.setValue('route_block_active', true);
+      }
+    } else if (daysToExpiry <= 31) {
+      gr.setValue('status', 'renewal_due');
+    } else {
+      gr.setValue('status', 'valid');
+    }
+    gr.update();
+  }
+  gs.info('Fleet Compliance: Daily status recompute completed');
+})();
+]]></script>
+    <sys_policy/>
+    <time_zone/>
+    <upgrade_safe>false</upgrade_safe>
+  </sysauto_script>
+</record_update>

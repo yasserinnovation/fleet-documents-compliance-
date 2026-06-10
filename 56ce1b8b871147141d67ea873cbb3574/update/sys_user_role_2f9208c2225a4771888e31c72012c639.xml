@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+  <sys_user_role action="INSERT_OR_UPDATE">
+    <sys_id>2f9208c2225a4771888e31c72012c639</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>sys_user_role_2f9208c2225a4771888e31c72012c639</sys_update_name>
+    <assignable_by/>
+    <can_delegate>true</can_delegate>
+    <description>Fleet Salesman (HHT) - Read own vehicle/driver docs</description>
+    <elevated_privilege>false</elevated_privilege>
+    <grantable>true</grantable>
+    <name>x_snc_gulf_fleet_0.salesman</name>
+    <scoped_admin>false</scoped_admin>
+    <suffix>salesman</suffix>
+  </sys_user_role>
+</record_update>
