@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_snc_gulf_fleet_0_compliance_document">
+  <x_snc_gulf_fleet_0_compliance_document action="INSERT_OR_UPDATE">
+    <sys_id>2627374b43174815908c3b3c89fd4bfe</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>x_snc_gulf_fleet_0_compliance_document_2627374b43174815908c3b3c89fd4bfe</sys_update_name>
+    <country>uae</country>
+    <days_to_expiry>78</days_to_expiry>
+    <document_type>istimara</document_type>
+    <expiry_date>2025-10-01</expiry_date>
+    <holder_type>vehicle</holder_type>
+    <holder_vehicle>FLT-UAE-1567</holder_vehicle>
+    <is_critical>true</is_critical>
+    <issue_date>2024-10-01</issue_date>
+    <lead_time_months>1</lead_time_months>
+    <reminder_date>2025-09-01</reminder_date>
+    <route_block_active>false</route_block_active>
+    <status>valid</status>
+    <version_number>1</version_number>
+  </x_snc_gulf_fleet_0_compliance_document>
+</record_update>

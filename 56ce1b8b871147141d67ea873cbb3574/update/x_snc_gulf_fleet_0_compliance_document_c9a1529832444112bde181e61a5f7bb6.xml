@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_snc_gulf_fleet_0_compliance_document">
+  <x_snc_gulf_fleet_0_compliance_document action="INSERT_OR_UPDATE">
+    <sys_id>c9a1529832444112bde181e61a5f7bb6</sys_id>
+    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+    <sys_update_name>x_snc_gulf_fleet_0_compliance_document_c9a1529832444112bde181e61a5f7bb6</sys_update_name>
+    <country>uae</country>
+    <days_to_expiry>189</days_to_expiry>
+    <document_type>transport_permit</document_type>
+    <expiry_date>2026-01-20</expiry_date>
+    <holder_type>vehicle</holder_type>
+    <holder_vehicle>FLT-UAE-3456</holder_vehicle>
+    <is_critical>false</is_critical>
+    <issue_date>2025-01-20</issue_date>
+    <lead_time_months>2</lead_time_months>
+    <reminder_date>2025-11-20</reminder_date>
+    <route_block_active>false</route_block_active>
+    <status>valid</status>
+    <version_number>1</version_number>
+  </x_snc_gulf_fleet_0_compliance_document>
+</record_update>
