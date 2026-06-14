@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_50ae8204326a457a8a952af50556b26c</sys_update_name>
     <country>uae</country>
     <days_to_expiry>243</days_to_expiry>
+    <document_category>vehicle</document_category>
+    <document_source>sap</document_source>
     <document_type>blue_card</document_type>
     <expiry_date>2026-03-15</expiry_date>
     <holder_type>vehicle</holder_type>

@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_33016769246c48fc8b8c2b73fc8fcaa1</sys_update_name>
     <country>ksa</country>
     <days_to_expiry>5</days_to_expiry>
+    <document_category>driver</document_category>
+    <document_source>successfactors</document_source>
     <document_type>driving_licence</document_type>
     <expiry_date>2025-07-20</expiry_date>
     <holder_driver>Mohammed Al-Rashidi</holder_driver>

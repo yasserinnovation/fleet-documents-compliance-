@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_1e45c371c6834b57979629b3bbe347b5</sys_update_name>
     <country>uae</country>
     <days_to_expiry>67</days_to_expiry>
+    <document_category>driver</document_category>
+    <document_source>successfactors</document_source>
     <document_type>driving_licence</document_type>
     <expiry_date>2025-09-20</expiry_date>
     <holder_driver>Ali Al-Mansouri</holder_driver>

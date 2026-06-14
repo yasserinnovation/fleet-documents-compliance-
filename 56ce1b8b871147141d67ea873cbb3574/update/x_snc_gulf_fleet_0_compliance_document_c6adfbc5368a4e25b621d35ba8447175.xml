@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_c6adfbc5368a4e25b621d35ba8447175</sys_update_name>
     <country>kuwait</country>
     <days_to_expiry>-75</days_to_expiry>
+    <document_category>vehicle</document_category>
+    <document_source>sap</document_source>
     <document_type>logo_permit</document_type>
     <expiry_date>2025-05-01</expiry_date>
     <holder_type>vehicle</holder_type>

@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_d7e8921cc62145f787f8f66fdfe027ab</sys_update_name>
     <country>oman</country>
     <days_to_expiry>153</days_to_expiry>
+    <document_category>driver</document_category>
+    <document_source>successfactors</document_source>
     <document_type>driving_licence</document_type>
     <expiry_date>2025-12-15</expiry_date>
     <holder_driver>Tariq Al-Balushi</holder_driver>

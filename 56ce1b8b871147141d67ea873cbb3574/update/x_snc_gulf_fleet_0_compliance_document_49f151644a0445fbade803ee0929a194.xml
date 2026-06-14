@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_49f151644a0445fbade803ee0929a194</sys_update_name>
     <country>ksa</country>
     <days_to_expiry>123</days_to_expiry>
+    <document_category>vehicle</document_category>
+    <document_source>sap</document_source>
     <document_type>istimara</document_type>
     <expiry_date>2025-11-15</expiry_date>
     <holder_type>vehicle</holder_type>

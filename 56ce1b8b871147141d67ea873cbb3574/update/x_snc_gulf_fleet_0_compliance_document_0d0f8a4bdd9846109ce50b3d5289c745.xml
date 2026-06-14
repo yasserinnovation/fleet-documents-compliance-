@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_0d0f8a4bdd9846109ce50b3d5289c745</sys_update_name>
     <country>ksa</country>
     <days_to_expiry>3</days_to_expiry>
+    <document_category>driver</document_category>
+    <document_source>successfactors</document_source>
     <document_type>driving_licence</document_type>
     <expiry_date>2025-07-18</expiry_date>
     <holder_driver>Abdullah Al-Qahtani</holder_driver>

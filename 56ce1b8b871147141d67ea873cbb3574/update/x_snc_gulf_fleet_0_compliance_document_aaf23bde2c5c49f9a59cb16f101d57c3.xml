@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_aaf23bde2c5c49f9a59cb16f101d57c3</sys_update_name>
     <country>oman</country>
     <days_to_expiry>-25</days_to_expiry>
+    <document_category>vehicle</document_category>
+    <document_source>sap</document_source>
     <document_type>voc_card</document_type>
     <expiry_date>2025-06-20</expiry_date>
     <holder_type>vehicle</holder_type>

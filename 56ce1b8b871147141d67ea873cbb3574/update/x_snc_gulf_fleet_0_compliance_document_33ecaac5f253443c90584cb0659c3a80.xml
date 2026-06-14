@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_33ecaac5f253443c90584cb0659c3a80</sys_update_name>
     <country>kuwait</country>
     <days_to_expiry>19</days_to_expiry>
+    <document_category>driver</document_category>
+    <document_source>successfactors</document_source>
     <document_type>driving_licence</document_type>
     <expiry_date>2025-08-03</expiry_date>
     <holder_driver>Hamad Al-Kuwari</holder_driver>

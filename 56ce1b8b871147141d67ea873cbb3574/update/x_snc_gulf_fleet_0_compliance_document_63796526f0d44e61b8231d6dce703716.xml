@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_63796526f0d44e61b8231d6dce703716</sys_update_name>
     <country>ksa</country>
     <days_to_expiry>15</days_to_expiry>
+    <document_category>vehicle</document_category>
+    <document_source>sap</document_source>
     <document_type>transport_permit</document_type>
     <expiry_date>2025-07-30</expiry_date>
     <holder_type>vehicle</holder_type>
