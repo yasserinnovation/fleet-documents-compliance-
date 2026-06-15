@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_d21628f6378640b88cf1a250662abfb9</sys_update_name>
     <country>uae</country>
     <days_to_expiry>1</days_to_expiry>
+    <document_category>vehicle</document_category>
+    <document_source>manual</document_source>
     <document_type>advertisement_permit</document_type>
     <expiry_date>2025-07-16</expiry_date>
     <holder_type>vehicle</holder_type>

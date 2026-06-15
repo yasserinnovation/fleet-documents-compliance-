@@ -5,6 +5,8 @@
     <sys_update_name>x_snc_gulf_fleet_0_compliance_document_8801d55eb01d44a6bfeb2620a10640ed</sys_update_name>
     <country>ksa</country>
     <days_to_expiry>109</days_to_expiry>
+    <document_category>vehicle</document_category>
+    <document_source>manual</document_source>
     <document_type>crash_barrier_certificate</document_type>
     <expiry_date>2025-11-01</expiry_date>
     <holder_type>vehicle</holder_type>
