@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="cmdb_model_category">
+    <cmdb_model_category action="INSERT_OR_UPDATE">
+        <allow_as_master>false</allow_as_master>
+        <allow_in_bundle>false</allow_in_bundle>
+        <allow_pre_allocation>false</allow_pre_allocation>
+        <asset_class/>
+        <bundle>false</bundle>
+        <capex_account/>
+        <cmdb_ci_class/>
+        <code/>
+        <contract_type/>
+        <display_pricing>yes</display_pricing>
+        <enforce_verification>false</enforce_verification>
+        <expense_account/>
+        <good_checkout_record_producer/>
+        <goods_receipt_required>yes</goods_receipt_required>
+        <install_base_item_class/>
+        <is_product_instance>false</is_product_instance>
+        <license_resource_category/>
+        <name>Cooler</name>
+        <onboard_lead>15</onboard_lead>
+        <ootb_category>n</ootb_category>
+        <parent_cateogry/>
+        <picture/>
+        <prepaid_account/>
+        <product_model_class/>
+        <product_type>good</product_type>
+        <purchasing_lead>5</purchasing_lead>
+        <service_checkout_record_producer/>
+        <services_ack/>
+        <sourcing_lead>3</sourcing_lead>
+        <spend_categorization>addressable</spend_categorization>
+        <sys_class_name>cmdb_model_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-12 02:03:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>98ac262787550f141d67ea873cbb35e2</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Cooler</sys_name>
+        <sys_package display_value="Gulf Fleet Doc Compliance" source="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gulf Fleet Doc Compliance">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+        <sys_update_name>cmdb_model_category_98ac262787550f141d67ea873cbb35e2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-12 02:03:46</sys_updated_on>
+    </cmdb_model_category>
+    <sys_translated_text action="delete_multiple" query="documentkey=98ac262787550f141d67ea873cbb35e2"/>
+</record_update>

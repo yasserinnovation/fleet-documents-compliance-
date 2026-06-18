@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="edd0fee901f8409c8c595b8db5304b07" label="Country Document Rule" name="x_snc_gulf_fleet_0_country_doc_rule" type="collection">
+        <element default="1" label="Lead Time (Months)" max_length="40" name="lead_time_months" type="integer"/>
+        <element default="true" label="Applicable" max_length="40" name="applicable" type="boolean"/>
+        <element choice="1" label="Document Type" mandatory="true" max_length="40" name="document_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Insurance" sequence="1" value="insurance"/>
+                <element inactive_on_update="false" label="Istimara (Registration)" sequence="0" value="istimara"/>
+                <element inactive_on_update="false" label="Transport Permit" sequence="7" value="transport_permit"/>
+                <element inactive_on_update="false" label="Driving Licence" sequence="2" value="driving_licence"/>
+                <element inactive_on_update="false" label="Crash Barrier Certificate" sequence="9" value="crash_barrier_certificate"/>
+                <element inactive_on_update="false" label="Blue Card" sequence="6" value="blue_card"/>
+                <element inactive_on_update="false" label="VOC Card" sequence="4" value="voc_card"/>
+                <element inactive_on_update="false" label="Advertisement Permit" sequence="8" value="advertisement_permit"/>
+                <element inactive_on_update="false" label="Logo Permit" sequence="5" value="logo_permit"/>
+                <element inactive_on_update="false" label="Municipality Card" sequence="3" value="municipality_card"/>
+            </choice>
+        </element>
+        <element label="Is Critical" max_length="40" name="is_critical" type="boolean"/>
+        <element choice="1" label="Country" mandatory="true" max_length="40" name="country" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="UAE" sequence="1" value="uae"/>
+                <element inactive_on_update="false" label="Oman" sequence="3" value="oman"/>
+                <element inactive_on_update="false" label="KSA" sequence="0" value="ksa"/>
+                <element inactive_on_update="false" label="Kuwait" sequence="2" value="kuwait"/>
+            </choice>
+        </element>
+    </element>
+</database>

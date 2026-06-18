@@ -1,15 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
-  <sys_user_role action="INSERT_OR_UPDATE">
-    <sys_id>d53530b4e3164a688d068436d44c5c8e</sys_id>
-    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
-    <sys_update_name>sys_user_role_d53530b4e3164a688d068436d44c5c8e</sys_update_name>
-    <assignable_by/>
-    <can_delegate>true</can_delegate>
-    <description>Fleet Mechanic (HHT) - View vehicle compliance status</description>
-    <elevated_privilege>false</elevated_privilege>
-    <grantable>true</grantable>
-    <name>x_snc_gulf_fleet_0.mechanic</name>
-    <scoped_admin>false</scoped_admin>
-    <suffix>mechanic</suffix>
-  </sys_user_role>
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Fleet Mechanic (HHT) - View vehicle compliance status</description>
+        <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
+        <federated_id>ckJ3mnSFfqHbpkxR8dH5MD3cta0qZKOFwlwCffqCqUU=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_gulf_fleet_0.mechanic</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>mechanic</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 20:59:24</sys_created_on>
+        <sys_id>d53530b4e3164a688d068436d44c5c8e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_gulf_fleet_0.mechanic</sys_name>
+        <sys_package display_value="Gulf Fleet Doc Compliance" source="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gulf Fleet Doc Compliance">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+        <sys_update_name>sys_user_role_d53530b4e3164a688d068436d44c5c8e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 20:59:24</sys_updated_on>
+    </sys_user_role>
 </record_update>

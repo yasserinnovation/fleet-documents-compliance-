@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="b57c50c6828d4791ac0205e4f07f5841" label="Compliance Document" name="x_snc_gulf_fleet_0_compliance_document" type="collection">
+        <element choice="1" label="Country" mandatory="true" max_length="40" name="country" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Oman" sequence="3" value="oman"/>
+                <element inactive_on_update="false" label="UAE" sequence="1" value="uae"/>
+                <element inactive_on_update="false" label="KSA" sequence="0" value="ksa"/>
+                <element inactive_on_update="false" label="Kuwait" sequence="2" value="kuwait"/>
+            </choice>
+        </element>
+        <element label="Geolocation Timestamp" max_length="40" name="geolocation_timestamp" type="glide_date_time"/>
+        <element default="1" label="Lead Time (Months)" max_length="40" name="lead_time_months" type="integer"/>
+        <element label="Reminder Date" max_length="40" name="reminder_date" type="glide_date"/>
+        <element choice="1" default="manual" label="Document Source" mandatory="true" max_length="40" name="document_source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="SuccessFactors (HR)" sequence="1" value="successfactors"/>
+                <element inactive_on_update="false" label="SAP (Vehicle Master)" sequence="0" value="sap"/>
+                <element inactive_on_update="false" label="Manual Entry" sequence="2" value="manual"/>
+            </choice>
+        </element>
+        <element label="Renewal Task" max_length="32" name="renewal_task" reference="task" type="reference"/>
+        <element label="Days to Expiry" max_length="40" name="days_to_expiry" read_only="true" read_only_option="instance_configured" type="integer"/>
+        <element label="Is Critical" max_length="40" name="is_critical" type="boolean"/>
+        <element label="Latitude" max_length="20" name="geolocation_lat" type="decimal"/>
+        <element label="Holder Driver" max_length="32" name="holder_driver" reference="sys_user" type="reference"/>
+        <element label="Last Renewed By" max_length="32" name="last_renewed_by" reference="sys_user" type="reference"/>
+        <element choice="1" default="vehicle" label="Document Category" mandatory="true" max_length="40" name="document_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Vehicle Document" sequence="0" value="vehicle"/>
+                <element inactive_on_update="false" label="Driver Document" sequence="1" value="driver"/>
+            </choice>
+        </element>
+        <element choice="1" display="true" label="Document Type" mandatory="true" max_length="40" name="document_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Transport Permit" sequence="7" value="transport_permit"/>
+                <element inactive_on_update="false" label="Driving Licence" sequence="2" value="driving_licence"/>
+                <element inactive_on_update="false" label="Blue Card" sequence="6" value="blue_card"/>
+                <element inactive_on_update="false" label="Insurance" sequence="1" value="insurance"/>
+                <element inactive_on_update="false" label="VOC Card" sequence="4" value="voc_card"/>
+                <element inactive_on_update="false" label="Municipality Card" sequence="3" value="municipality_card"/>
+                <element inactive_on_update="false" label="Advertisement Permit" sequence="8" value="advertisement_permit"/>
+                <element inactive_on_update="false" label="Logo Permit" sequence="5" value="logo_permit"/>
+                <element inactive_on_update="false" label="Crash Barrier Certificate" sequence="9" value="crash_barrier_certificate"/>
+                <element inactive_on_update="false" label="Istimara (Registration)" sequence="0" value="istimara"/>
+            </choice>
+        </element>
+        <element default="1" label="Version Number" max_length="40" name="version_number" type="integer"/>
+        <element label="Holder Vehicle" max_length="32" name="holder_vehicle" reference="cmdb_ci" type="reference"/>
+        <element label="Route Block Active" max_length="40" name="route_block_active" type="boolean"/>
+        <element label="Expiry Date" mandatory="true" max_length="40" name="expiry_date" type="glide_date"/>
+        <element label="Longitude" max_length="20" name="geolocation_lon" type="decimal"/>
+        <element choice="1" label="Holder Type" mandatory="true" max_length="40" name="holder_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Driver" sequence="1" value="driver"/>
+                <element inactive_on_update="false" label="Vehicle" sequence="0" value="vehicle"/>
+            </choice>
+        </element>
+        <element label="Issue Date" max_length="40" name="issue_date" type="glide_date"/>
+        <element label="Parent Document" max_length="32" name="parent_document" reference="x_snc_gulf_fleet_0_compliance_document" type="reference"/>
+        <element label="Registered By" max_length="32" name="registered_by" reference="sys_user" type="reference"/>
+        <element choice="1" default="valid" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Expired" sequence="3" value="expired"/>
+                <element inactive_on_update="false" label="Renewing" sequence="2" value="renewing"/>
+                <element inactive_on_update="false" label="Valid" sequence="0" value="valid"/>
+                <element inactive_on_update="false" label="Renewed" sequence="4" value="renewed"/>
+                <element inactive_on_update="false" label="Renewal Due" sequence="1" value="renewal_due"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="holder_driver"/>
+        </index>
+        <index name="index2">
+            <element name="holder_vehicle"/>
+        </index>
+        <index name="index3">
+            <element name="last_renewed_by"/>
+        </index>
+        <index name="index4">
+            <element name="parent_document"/>
+        </index>
+        <index name="index5">
+            <element name="registered_by"/>
+        </index>
+        <index name="index6">
+            <element name="renewal_task"/>
+        </index>
+    </element>
+</database>

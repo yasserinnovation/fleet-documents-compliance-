@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="3ab4b2a787d50f141d67ea873cbb352f" sys_domain="global" table="sn_ent_transportation_asset" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 02:39:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>bab4b2a787d50f141d67ea873cbb35d3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_ent_transportation_asset" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">3ab4b2a787d50f141d67ea873cbb352f</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">beb4b2a787d50f141d67ea873cbb357a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 02:39:09</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 02:39:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4bb4f2a787d50f141d67ea873cbb352e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_ent_transportation_asset" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">3ab4b2a787d50f141d67ea873cbb352f</sys_ui_form>
+            <sys_ui_section caption="General" display_value="General" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">36b4b2a787d50f141d67ea873cbb35d4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 02:39:09</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:43:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>737a376787594f141d67ea873cbb35b9</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_ent_transportation_asset" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">3ab4b2a787d50f141d67ea873cbb352f</sys_ui_form>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:43:58</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:41:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f7d93b6387594f141d67ea873cbb35e8</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_ent_transportation_asset" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">3ab4b2a787d50f141d67ea873cbb352f</sys_ui_form>
+            <sys_ui_section caption="Usage" display_value="Usage" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">bfd93b6387594f141d67ea873cbb35d2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:43:58</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 02:39:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3ab4b2a787d50f141d67ea873cbb356c</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_ent_transportation_asset" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">3ab4b2a787d50f141d67ea873cbb352f</sys_ui_form>
+            <sys_ui_section caption="Financial" display_value="Financial" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">b6b4b2a787d50f141d67ea873cbb355f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:43:58</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 02:39:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>36b4b2a787d50f141d67ea873cbb357a</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_ent_transportation_asset" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">3ab4b2a787d50f141d67ea873cbb352f</sys_ui_form>
+            <sys_ui_section caption="Contracts" display_value="Contracts" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">b2b4b2a787d50f141d67ea873cbb356d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:43:58</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 02:39:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0fb4f2a787d50f141d67ea873cbb354a</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_ent_transportation_asset" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">3ab4b2a787d50f141d67ea873cbb352f</sys_ui_form>
+            <sys_ui_section caption="Depreciation" display_value="Depreciation" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">c3b4f2a787d50f141d67ea873cbb352f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:43:58</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 02:39:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0bb4f2a787d50f141d67ea873cbb3552</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_ent_transportation_asset" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">3ab4b2a787d50f141d67ea873cbb352f</sys_ui_form>
+            <sys_ui_section caption="Activities" display_value="Activities" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">87b4f2a787d50f141d67ea873cbb354b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:43:58</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 02:39:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3eb4b2a787d50f141d67ea873cbb355e</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="sn_ent_transportation_asset" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">3ab4b2a787d50f141d67ea873cbb352f</sys_ui_form>
+            <sys_ui_section caption="Purchasing" display_value="Purchasing" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">bab4b2a787d50f141d67ea873cbb3533</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:43:58</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>sn_ent_transportation_asset</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 02:39:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3ab4b2a787d50f141d67ea873cbb352f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sn_ent_transportation_asset</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Gulf Fleet Doc Compliance" source="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Gulf Fleet Doc Compliance">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+            <sys_update_name>sys_ui_form_sections_3ab4b2a787d50f141d67ea873cbb352f</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 02:39:08</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

@@ -1,15 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
-  <sys_user_role action="INSERT_OR_UPDATE">
-    <sys_id>953baddabf8f4e53a9c2a2482b18e4bd</sys_id>
-    <sys_scope display_value="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_scope>
-    <sys_update_name>sys_user_role_953baddabf8f4e53a9c2a2482b18e4bd</sys_update_name>
-    <assignable_by/>
-    <can_delegate>true</can_delegate>
-    <description>Fleet Executive - Dashboard view and analytics</description>
-    <elevated_privilege>false</elevated_privilege>
-    <grantable>true</grantable>
-    <name>x_snc_gulf_fleet_0.exec</name>
-    <scoped_admin>false</scoped_admin>
-    <suffix>exec</suffix>
-  </sys_user_role>
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Fleet Executive - Dashboard view and analytics</description>
+        <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
+        <federated_id>/zY/IOGrT2qJmWWDWESJs8v+Muluw9hmDTD6jzbbUtk=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_gulf_fleet_0.exec</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>exec</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 20:59:24</sys_created_on>
+        <sys_id>953baddabf8f4e53a9c2a2482b18e4bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_gulf_fleet_0.exec</sys_name>
+        <sys_package display_value="Gulf Fleet Doc Compliance" source="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gulf Fleet Doc Compliance">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+        <sys_update_name>sys_user_role_953baddabf8f4e53a9c2a2482b18e4bd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 20:59:24</sys_updated_on>
+    </sys_user_role>
 </record_update>

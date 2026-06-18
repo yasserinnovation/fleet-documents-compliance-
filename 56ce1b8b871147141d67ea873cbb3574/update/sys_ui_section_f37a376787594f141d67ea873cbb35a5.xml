@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Technical" section_id="f37a376787594f141d67ea873cbb35a5" sys_domain="global" table="sn_ent_transportation_asset" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>vin</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:51:14</sys_created_on>
+            <sys_id>e22cb7af87594f141d67ea873cbb35d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:51:14</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_route_type</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:51:14</sys_created_on>
+            <sys_id>622cb7af87594f141d67ea873cbb35d7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:51:14</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_livery_capacity</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:51:14</sys_created_on>
+            <sys_id>ee2cb7af87594f141d67ea873cbb35d7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:51:14</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_route_number</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:51:14</sys_created_on>
+            <sys_id>6e2cb7af87594f141d67ea873cbb35d8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:51:14</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:51:14</sys_created_on>
+            <sys_id>ea2cb7af87594f141d67ea873cbb35d9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:51:14</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_fuel_tag_no</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:51:14</sys_created_on>
+            <sys_id>6a2cb7af87594f141d67ea873cbb35da</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:51:14</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_crash_barrier_tag_no</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:51:14</sys_created_on>
+            <sys_id>e62cb7af87594f141d67ea873cbb35db</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:51:14</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_s4_hana_plant_code</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:51:14</sys_created_on>
+            <sys_id>662cb7af87594f141d67ea873cbb35dc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:51:14</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_chassis_sap_no</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:51:14</sys_created_on>
+            <sys_id>e22cb7af87594f141d67ea873cbb35dd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Technical" display_value="Technical" name="sn_ent_transportation_asset" sys_domain="global" view="Default view">f37a376787594f141d67ea873cbb35a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:51:14</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Technical</caption>
+            <header>false</header>
+            <name>sn_ent_transportation_asset</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 07:43:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f37a376787594f141d67ea873cbb35a5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sn_ent_transportation_asset</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Gulf Fleet Doc Compliance" source="x_snc_gulf_fleet_0">56ce1b8b871147141d67ea873cbb3574</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Gulf Fleet Doc Compliance">56ce1b8b871147141d67ea873cbb3574</sys_scope>
+            <sys_update_name>sys_ui_section_f37a376787594f141d67ea873cbb35a5</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-12 07:43:58</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

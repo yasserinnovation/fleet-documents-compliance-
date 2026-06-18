@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5d5f111b878d03103c7f33370cbb350a" extends="cmdb_ci_transport" label="Vehicle" max_length="40" name="cmdb_ci_vehicle" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="VIN" max_length="100" name="x_snc_gulf_fleet_0_vin" type="string"/>
+        <element attributes="encode_utf8=false" label="Mileage Read by" max_length="32" name="x_snc_gulf_fleet_0_mileage_read_by" reference="sys_user" type="reference"/>
+        <element label="Fuel Tank" max_length="15" name="x_snc_gulf_fleet_0_fuel_tank" type="decimal"/>
+        <element label="Mileage" max_length="40" name="x_snc_gulf_fleet_0_mileage" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Mileage Read Date" max_length="40" name="x_snc_gulf_fleet_0_mileage_read_date" type="glide_date_time"/>
+    </element>
+</database>
